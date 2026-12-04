@@ -33,3 +33,34 @@ function createCalendar(month) {
 }
 
 
+const selectColor = document.getElementById('themeColor');
+const html = document.querySelector('html');
+
+selectColor.addEventListener('change', () => {
+    const colorCHoice = selectColor.value;
+    html.style.backgroundColor = colorCHoice;
+    html.style.color= 'white'
+
+    // //switch
+    // switch (colorCHoice) {
+    //     case 'green':
+    //         updateColor('green', 'white');
+    //         break;
+    //     case 'red' :
+    //         updateColor('red', 'white');
+    //         break;
+    //     case 'yellow':
+    //         updateColor('yellow', 'white');
+    //         break;
+        
+    //         default:
+    // }
+});
+
+
+function updateColor(bgColor, txtColor) {
+    html.style.backgroundColor = bgColor;
+    html.style.color = txtColor;
+}
+
+
