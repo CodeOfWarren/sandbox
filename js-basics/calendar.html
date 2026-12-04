@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar</title>
+
+    <style>
+        ul {
+            list-style: none;
+            margin:0;
+            padding: 0  ;
+            display: flex;
+            flex-flow: row wrap;
+            li {
+                width: 23%;
+            }
+        }
+    </style>
+</head>
+<body>
+  
+    <label for="month">Select Month:</label>
+    
+    <select id="month" name="month">
+        <option value="" disabled selected>Select a month</option>
+        <option value="January">January</option>
+        <option value="February">February</option>
+        <option value="March">March</option>
+        <option value="April">April</option>
+        <option value="May">May</option>
+        <option value="June">June</option>
+        <option value="July">July</option>
+        <option value="August">August</option>
+        <option value="September">September</option>
+        <option value="October">October</option>
+        <option value="November">November</option>
+        <option value="December">December</option>
+    </select>
+    <h1></h1>
+    <p></p>
+    <ul></ul>
+    
+</body>
+<script src="./calendar.js" type="module"></script>
+</html>

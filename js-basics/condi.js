@@ -78,5 +78,26 @@ function update(bgColor, textColor) {
 weatherChoice.addEventListener("change", () =>
   weatherChoice.value === "rainy" 
     ? update("blue", "White") 
-    : update("red", "white"),     
+    : update("red", "white"),        
 );
+
+
+//exer1
+
+let temperature = 28;
+
+let temper = temperature > 30
+    ? 'Hot'
+    : 'Cold'
+
+console.log(temper);
+
+///exer2
+
+const isONline = true;
+
+let stat = isONline
+    ? 'True'
+    : 'False'
+
+    console.log(stat)
