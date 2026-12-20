@@ -46,20 +46,40 @@
 //AND OR !NOT TASK//
 //check the range
 
-const age = 24;
+// const age = 24;
 
-if (age >= 14 && age <= 90)  {
-    alert('inclusively');
-} else {
-    alert('not inc');
-}
+// if (age >= 14 && age <= 90)  {
+//     alert('inclusively');
+// } else {
+//     alert('not inc');
+// }
 
-//check the rage out side
+// //check the rage out side
 
-if (!(age >= 14 && age <= 90)) {
-    alert('not inc2');
-} else {
-    alert('inc');
-}
+// if (!(age >= 14 && age <= 90)) {
+//     alert('not inc2');
+// } else {
+//     alert('inc');
+// }
 //(age < 14 || age > 90) // same result
+
+
+//CHECK LOGIN
+
+const login = prompt('Who are you?','enter login details');
+
+const result = (login.trim() == "") ? 'Cancelled' :
+               (login.trim() == 'Admin') ? showPassword() : "I don't know you";
+
+function showPassword() {
+    const pass = prompt('Enter Password',' pass');
+    const message = (pass.trim() =='TheMaster') ? 'Welcome' : 
+                    (pass.trim() == "") ? 'Cancelled': 'Wrong password';
+
+    return message;
+}
+               
+alert(result);
+
+
 
