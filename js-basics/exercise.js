@@ -41,3 +41,25 @@
 //             (login == 'Director') ? 'Greetings' :
 //             (login == '') ? 'No Login' : '';
 // alert(message)
+
+
+//AND OR !NOT TASK//
+//check the range
+
+const age = 24;
+
+if (age >= 14 && age <= 90)  {
+    alert('inclusively');
+} else {
+    alert('not inc');
+}
+
+//check the rage out side
+
+if (!(age >= 14 && age <= 90)) {
+    alert('not inc2');
+} else {
+    alert('inc');
+}
+//(age < 14 || age > 90) // same result
+
